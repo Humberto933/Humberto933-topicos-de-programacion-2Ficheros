@@ -1,0 +1,7 @@
+Nombre: Jesús Humberto
+Apellido Paterno: Uribe
+Apellido Materno: Tapia
+Fecha Nacimiento: 19-08-1993
+CURP: jhut485u943uif
+Domicilio: corregidora Qro
+---------------------------
